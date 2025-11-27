@@ -1,0 +1,113 @@
+/* Global */
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* Cards */
+.question-card,
+.result-card {
+  background: #ffffff;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.question-card:hover,
+.result-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Question & Result Text */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Options */
+.option {
+  display: block;
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+
+.option:hover {
+  background: #e0f2fe;
+  border-color: #60a5fa;
+}
+
+/* Timer */
+.timer {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ef4444;
+}
+
+/* Correct / Wrong */
+.correct {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.wrong {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Buttons */
+.submit-btn,
+.restart-btn {
+  padding: 12px 25px;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 15px;
+}
+
+.submit-btn:hover,
+.restart-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Explanation */
+.result-card p b {
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .question-card,
+  .result-card {
+    padding: 15px 20px;
+  }
+}
