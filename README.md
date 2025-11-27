@@ -8,50 +8,48 @@ A fully functional **MCQ Quiz Web Application** built using the **MERN Stack (Mo
 
 FeatureDescriptionMCQ QuizMinimum 5 questions fetched from MongoDBTimer10-minute countdown, auto submits on time endResult PageDisplays score & per-question statusReviewShows user answer, correct answer & explanationFully DynamicAll questions & answers stored in MongoDBResponsive UIClean and easy-to-use interface
 
-🛠️ **Tech Stack**
-------------------
+---
+## 🛠 Tech Stack
 
-ComponentTechnologyFrontendReact + ViteBackendNode.js + ExpressDatabaseMongoDBCommunicationREST API + AxiosStylingCSS
+| Layer | Technology |
+|-------|-------------|
+| Frontend | React + Vite |
+| Backend | Node.js + Express |
+| Database | MongoDB |
+| API Communication | REST API + Axios |
+| Styling | CSS |
 
-📂 **Folder Structure**
------------------------
+---
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   mcq-quiz-app/   ├── backend/   │   ├── models/   │   ├── routes/   │   ├── controllers/   │   ├── config/   │   ├── seed.js   │   └── index.js   │   └── frontend/       ├── src/       │   ├── pages/       │   ├── components/       │   ├── hooks/       │   ├── utils/       │   └── styles/   `
 
 ⚙️ **Backend Setup**
 --------------------
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   cd backend  npm install   `
+`   cd backend  npm install   `
 
 ### 🔹 Add .env file
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   MONGO_URI=mongodb://127.0.0.1:27017/mcq_quiz  PORT=5000   `
+`   MONGO_URI=mongodb://127.0.0.1:27017/mcq_quiz  PORT=5000   `
 
 ### 🔹 Seed sample questions
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   node seed.js   `
+`   node seed.js   `
 
 ### 🔹 Start server
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   npm run dev   # or node index.js   `
+`   npm run dev   # or node index.js   `
 
 Backend will run at:
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   http://localhost:5000   `
+`   http://localhost:5000   `
 
 💻 **Frontend Setup**
 ---------------------
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   cd frontend  npm install  npm run dev   `
+`   cd frontend  npm install  npm run dev   `
 
 Frontend will run at:
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   http://localhost:5173   `
+`   http://localhost:5173   `
 
 🔗 **API Endpoint**
 -------------------
 
-MethodEndpointDescriptionGET/api/questionsFetch all quiz questions
+Method Endpoint Description 
+GET /api/questions Fetch all quiz questions
 
 🧪 **How to Use**
 -----------------
@@ -75,24 +73,24 @@ MethodEndpointDescriptionGET/api/questionsFetch all quiz questions
     *   Correct / Wrong status
         
     *   Explanation
-        
-
-📸 **Demo Screenshots**
------------------------
-
-(📌 Add here after your final demo recording / screenshots)
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   - Quiz Page UI  - Timer  - Result Page with review   `
 
 🛡️ **Learning Outcomes**
 -------------------------
 
-✔ REST API development✔ CRUD with MongoDB✔ State management & component structuring in React✔ React Router navigation✔ Timer using custom hook✔ Full-stack deployment workflow
+✔ REST API development
+✔ CRUD with MongoDB
+✔ State management & component structuring in React
+✔ React Router navigation
+✔ Timer using custom hook
+✔ Full-stack deployment workflow
 
 📌 **Future Enhancements (Optional)**
 -------------------------------------
 
-🔹 User authentication & login🔹 Multiple quiz categories🔹 Leaderboard🔹 Admin dashboard for adding questions
+🔹 User authentication & login
+🔹Multiple quiz categories
+🔹 Leaderboard
+🔹 Admin dashboard for adding questions
 
 ✨ **Author**
 ------------
